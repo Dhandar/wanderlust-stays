@@ -1,6 +1,8 @@
 <% layout("/layouts/boilerplate")%>
 <script>
     const mapToken = "<%= process.env.MAP_TOKEN %>" ;
+    const listing = <%- JSON.stringify(listing) %> ;
+    // const location = <%= listing.location %>
 </script>
 
 <body>
@@ -130,4 +132,3 @@
     <script src="/js/map.js"></script>
 
 </body>
-<script src="/js/map.js"></script>
